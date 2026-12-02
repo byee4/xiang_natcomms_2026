@@ -1,0 +1,144 @@
+#!/usr/bin/env eCLIP_singleend_nostats
+
+### using eCLIP 0.6.0 and clipper/8566530fa8b27b8840479fde6860572007c88261 for Veros genome annotations ###
+
+dataset: eCLIP8_1
+species: ChlSab2_Sars
+
+chrom_sizes:
+  class: File
+  path: /projects/ps-yeolab3/bay001/annotations/ChlSab2/star_2_5_2b_Chlorocebus_sabaeus_Sars_cov_2/chrNameLength.txt
+
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab3/bay001/annotations/ChlSab2/star_2_5_2b_Chlorocebus_sabaeus_Sars_cov_2/
+
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab4/genomes/RepBase18.05.fasta/STAR_fixed/
+
+samples:
+  -
+    - ip_read:
+      name: Vero_NSP8-1-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP8-1-IP_S1_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_NSP8-1-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP8-1-IN_S9_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: Vero_NSP8-2-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP12-1-IP_S3_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_NSP8-2-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP8-2-IN_S10_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: Vero_RbIgG_LMW-1-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_MsIgG_LMW-1-IP_S8_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_RbIgG_LMW-1-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_MsIgG_LMW-1-IN_S7_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: Vero_N-1-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_N-1-IP_S5_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_N-1-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_N-1-IN_S13_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: Vero_N-2-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_N-2-IP_S6_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_N-2-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_N-2-IN_S14_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+
+  -
+    - ip_read:
+      name: Vero_NSP12-1-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP8-2-IP_S2_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_NSP12-1-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP12-1-IN_S11_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: Vero_NSP12-2-IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP12-2-IP_S4_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    - input_read:
+      name: Vero_NSP12-2-IN
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20210414_joy_danielle_sara/igm-storage2.ucsd.edu/210411_A00953_0273_AH3MK2DSX2/Vero_NSP12-2-IN_S12_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+        
+blacklist_file:
+  class: File
+  path: /projects/ps-yeolab4/software/eclip/0.6.0/examples/inputs/eCLIP_blacklistregions.nospecies.bed

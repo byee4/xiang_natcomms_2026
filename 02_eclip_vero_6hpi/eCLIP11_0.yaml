@@ -1,0 +1,127 @@
+#!/usr/bin/env eCLIP_singleend_nostats
+
+### using eCLIP 0.6.0 and clipper/8566530fa8b27b8840479fde6860572007c88261 for Veros genome annotations ###
+
+dataset: eCLIP11_0
+species: ChlSab2_Sars
+
+chrom_sizes:
+  class: File
+  path: /projects/ps-yeolab3/bay001/annotations/ChlSab2/star_2_5_2b_Chlorocebus_sabaeus_Sars_cov_2/chrNameLength.txt
+
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab3/bay001/annotations/ChlSab2/star_2_5_2b_Chlorocebus_sabaeus_Sars_cov_2/
+
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab4/genomes/RepBase18.05.fasta/STAR_fixed/
+
+samples:
+  -
+    - ip_read:
+      name: NCP_1-IP
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NCP_1_IP.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+    - input_read:
+      name: NCP_1-IN
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NCP_1_IN.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: NCP_2-IP
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NCP_2_IP.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+    - input_read:
+      name: NCP_2-IN
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NCP_2_IN.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: NSP12_1-IP
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP12_1_IP.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+    - input_read:
+      name: NSP12_1-IN
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP12_1_IN.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: NSP12_2-IP
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP12_2_IP.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+    - input_read:
+      name: NSP12_2-IN
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP12_2_IN.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: NSP8_1-IP
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP8_1_IP.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+    - input_read:
+      name: NSP8_1-IN
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP8_1_IN.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+  -
+    - ip_read:
+      name: NSP8_2-IP
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP8_2_IP.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+    - input_read:
+      name: NSP8_2-IN
+      read1:
+        class: File
+        path: <raw_fastq_dir>/NSP8_2_IN.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/a_adapters.fasta
+
+
+blacklist_file:
+  class: File
+  path: /projects/ps-yeolab4/software/eclip/0.6.0/examples/inputs/eCLIP_blacklistregions.nospecies.bed
