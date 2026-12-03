@@ -33,9 +33,8 @@ regulatory sites.* Nature Communications (2026). doi:10.1038/s41467-026-78788-z
   IDR pipeline `0.0.6`.
 - STAR index `star_2_5_2b_Chlorocebus_sabaeus_Sars_cov_2` (STAR 2.5.2b), repeat-element index
   RepBase 18.05, CLIPper `8566530` (ChlSab2_Sars species).
-- The Methods of the paper cite **STAR 2.7.11a** and **SAMtools v1.9**; the manifests in this
-  repo use the STAR 2.5.2b index above. Downstream bedGraph/window analysis (co-author code, see
-  below) may have used the versions named in the Methods.
+- The Methods of the paper cite **STAR 2.7.11a** and **SAMtools v1.9**. The BAMs of both runs
+  were aligned with STAR 2.5.2b (BAM `@PG VN:STAR_2.5.2b` and the STAR logs).
 
 ## Co-author analyses (not included)
 
@@ -60,13 +59,16 @@ git-ignored folder `joy_xiang/` holds symlinks to it:
   `02_eclip_vero_6hpi/eCLIP11_0.yaml` it is replaced by `<raw_fastq_dir>`. Nothing else was
   changed.
 - Notebook outputs were cleared and `execution_count` reset; code is otherwise unmodified.
-- In `eCLIP8b.yaml` two IP samples are crossed with respect to their FASTQ file names
-  (`Vero_NSP8-2-IP` reads `Vero_NSP12-1-IP_*.fastq.gz` and `Vero_NSP12-1-IP` reads
-  `Vero_NSP8-2-IP_*.fastq.gz`), and `Vero_RbIgG_LMW-1` reads the `Vero_MsIgG_LMW-1` FASTQs.
-  The crossing appears only in this April 2021 sequencing run; the February 2021 manifests
-  (`eCLIP8_0/1/2`, an earlier sequencing run, not included) pair each sample with its own-named
-  FASTQ. The manifest is kept exactly as it was run, since its outputs are the files deposited
-  in GEO.
+- The raw FASTQ file names of two IP libraries are swapped: the file named
+  `Vero_NSP12-1-IP_*.fastq.gz` holds the NSP8 rep2 IP, and `Vero_NSP8-2-IP_*.fastq.gz` holds the
+  NSP12 rep1 IP. `eCLIP8b.yaml` assigns them to the correct samples, so the outputs and the GEO
+  GSE173498 sample labels are correct (the GEO metadata pairs each sample with the same FASTQ as
+  the manifest). `Vero_RbIgG_LMW-1` reads the `Vero_MsIgG_LMW-1` FASTQs.
+- The earlier February 2021 sequencing of the same libraries (`permanent_data/20210219_eclip8/`,
+  manifests `eCLIP8_0/1/2`, not included) paired each sample with its own-named FASTQ, so its
+  NSP8-2 and NSP12-1 IP outputs are swapped. Viral-genome coverage confirms it: February
+  "NSP8-2" correlates with April NSP12-1 (Spearman 0.98, 50-nt bins, + strand) and February
+  "NSP12-1" with April NSP8-2 (0.98). The published analyses read the April outputs.
 - GEO GSE173498 describes the Vero E6 infection as MOI 0.02 for 48 h; the Methods of this paper
   state MOI 0.01 for 48 h (and MOI 1 for 6 h).
 - The 6 hpi eCLIP libraries (`02_eclip_vero_6hpi/`) are not present in GSE173508, which was last
