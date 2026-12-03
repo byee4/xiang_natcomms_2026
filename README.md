@@ -63,7 +63,10 @@ git-ignored folder `joy_xiang/` holds symlinks to it:
   `Vero_NSP12-1-IP_*.fastq.gz` holds the NSP8 rep2 IP, and `Vero_NSP8-2-IP_*.fastq.gz` holds the
   NSP12 rep1 IP. `eCLIP8b.yaml` assigns them to the correct samples, so the outputs and the GEO
   GSE173498 sample labels are correct (the GEO metadata pairs each sample with the same FASTQ as
-  the manifest). `Vero_RbIgG_LMW-1` reads the `Vero_MsIgG_LMW-1` FASTQs.
+  the manifest). Likewise the `Vero_MsIgG_LMW-1` FASTQs are the rabbit IgG library
+  `Vero_RbIgG_LMW-1`, as named in the manifest: the IP FASTQ shares 9.6% of its distinct reads
+  (first 40 nt, UMI included) with the February 2021 sequencing of `Vero_RbIgG_LMW-1-IP`, against
+  1.0–1.7% for other libraries. No mouse IgG library was sequenced in either run.
 - The earlier February 2021 sequencing of the same libraries (`permanent_data/20210219_eclip8/`,
   manifests `eCLIP8_0/1/2`, not included) paired each sample with its own-named FASTQ, so its
   NSP8-2 and NSP12-1 IP outputs are swapped. Viral-genome coverage confirms it: February
