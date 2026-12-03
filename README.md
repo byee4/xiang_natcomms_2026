@@ -1,4 +1,4 @@
-# xiang_natcomms_2026
+# Genome-scale eCLIP mapping of SARS-CoV-2 RNA interactions with NSP8, NSP12, and N reveals regulatory sites
 
 Code by Brian A. Yee for:
 
